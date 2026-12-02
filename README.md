@@ -445,6 +445,11 @@ macOS (OS X 10.10  or higher) and Windows (Windows 7 or higher)
 - [Clicker Heroes 1.0 HS Optimizer](https://superbob.github.io/clicker-heroes-1.0-hsoptimizer/#!/)
 - [A calculator for Clicker Heroes](https://kepow.org/clickerheroes/) - Clicker Heroes Optimizer
 - [ANCIENT CALCULATOR(Clicker Heroes v1.0e10)](https://graceoflives.github.io/fluffy-garbanzo/) - Level your Ancients to your heart's content with this tool
+- [Ant Games / 蚂蚁游戏](https://antgames.ai/) - Free original browser games with no sign-up, no pay-to-win, and nothing to install (supports English and Chinese) / 无需注册、免安装、无氪金的原创网页游戏站点（支持中英文）
+- [WARSHIP WORKSHOP / 战舰工坊](https://antgames.ai/play/warship-workshop/) - Free 3D warship builder and space auto battler with 289 parts, 30 hulls, and a 1000-place ladder / 免费 3D 战舰拼装与太空自动对战游戏
+- [BRIDGE STRESS TEST / 桥梁压力测试](https://antgames.ai/play/bridge-stress-test/) - Free physics bridge-building simulation with timber, rope, iron and steel, stress colours, slow-motion break replays, 60 levels, and a sandbox editor / 免费物理造桥模拟游戏
+- [SCARECROW SMASHER / 流星锤打稻草人](https://antgames.ai/play/scarecrow-smasher/) - Free movement-only arena brawler with a swinging chained iron ball across 8 waves, 26 cards, and 10 nights / 免费纯移动操作竞技场动作游戏
+- [STAR AGAINST THE DARK / 孤星破暗](https://antgames.ai/play/star-against-the-dark/) - Free space survivor-like roguelite where orbiting worlds are your weapons, featuring alignment beams, 5 epochs & 5 bosses, daily run, and endless mode / 免费太空幸存者类 Roguelite 游戏
 
 ## Job
 
