@@ -131,6 +131,7 @@
   - [freecodecamp](https://freecodecamp.cn/home)
   - [visualgo](https://visualgo.net/en) - visualising data structures and algorithms through animation
   - [Better Go Playground](https://goplay.tools/) - Better Go Playground with syntax highlight support
+  - [OnlineCompiler.io](https://onlinecompiler.io/online-compiler) - Free online compiler for 46 languages, with an API that runs code and checks it against test cases.
 
 - DATABASE
 
