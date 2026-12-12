@@ -47,6 +47,7 @@
 - [AI Prompt Marketplace](https://www.aiprm.com/) - Get the most out of generative AI with the best prompts from our marketplace of prompt engineers.
 - [ChatPDF](https://www.chatpdf.com/) - Chat with any PDF
 - [ZZZ Code AI](https://zzzcode.ai/) - Free AI-powered website to get any programming question answered or code generated.
+- [FrameSprite](https://www.framesprite.com/) - AI 2D sprite animation & transparent sprite sheet generator with free browser sprite sheet/tilemap tools and 30 free signup credits.
 
 ## Programming
 
