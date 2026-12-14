@@ -47,6 +47,7 @@
 - [AI Prompt Marketplace](https://www.aiprm.com/) - Get the most out of generative AI with the best prompts from our marketplace of prompt engineers.
 - [ChatPDF](https://www.chatpdf.com/) - Chat with any PDF
 - [ZZZ Code AI](https://zzzcode.ai/) - Free AI-powered website to get any programming question answered or code generated.
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Free 15-language health directory, 16 browser-private WHO Asia-Pacific clinical calculators, 5 `SKILL.md` agent skills, and zero-auth Remote Medical MCP (`https://healthvietnam.com/mcp`).
 
 ## Programming
 
