@@ -215,6 +215,7 @@
 
 - [Design Details](https://designdetails.io/) - Free library of real website designs with full-page captures, motion recordings, typography, and color breakdowns.
 - [motion-skills](https://github.com/iart-ai/motion-skills) - Free, MIT-licensed skills that help AI coding agents make motion graphics, kinetic typography and explainer videos.
+- [SpokesX Video Planning Tools](https://www.spokesx.com/tools) - Eight free, no-signup browser utilities for short-form video creators, including a 9:16 safe-zone overlay checker, script-to-duration timer, and 4-beat storyboard planner.
 
 ## Picture
 
