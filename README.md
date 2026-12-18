@@ -186,6 +186,7 @@
 - Guidance
 
   - [web.dev](https://web.dev/) - Guidance to build modern web experiences that work on any browser.
+  - [BlenderAPI 3D & Render Glossary](https://blenderapi.com/render-glossary) - Free 3D graphics and rendering reference (path tracing, BVH, PBR shading, color management, 3D file formats) with in-browser interactive labs.
 
 ## Design
 
