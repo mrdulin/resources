@@ -445,6 +445,7 @@ macOS (OS X 10.10  or higher) and Windows (Windows 7 or higher)
 - [Clicker Heroes 1.0 HS Optimizer](https://superbob.github.io/clicker-heroes-1.0-hsoptimizer/#!/)
 - [A calculator for Clicker Heroes](https://kepow.org/clickerheroes/) - Clicker Heroes Optimizer
 - [ANCIENT CALCULATOR(Clicker Heroes v1.0e10)](https://graceoflives.github.io/fluffy-garbanzo/) - Level your Ancients to your heart's content with this tool
+- [Daily Japan Tea Map Quiz](https://www.prefecturestea.com/daily-japan-tea-map-quiz) - Free, no-signup daily browser geography puzzle where players guess a mystery Japanese tea-growing prefecture across 19 regions using distance, compass bearings, and harvest clues.
 
 ## Job
 
