@@ -1,10 +1,9 @@
 name: URL Security Scan
 
-# pull_request_target 在 base 仓库上下文运行:
-# - fork PR 也有写权限，可以更新 PR 评论
-# - checkout 的是 base 分支，脚本/白名单始终来自可信代码，不执行 PR 引入的代码
+# pull_request 在 PR 的合并结果上下文运行。checkout 显式使用 base SHA，
+# 确保脚本和白名单始终来自可信的 base 分支，而不会执行 PR 引入的代码。
 on:
-  pull_request_target:
+  pull_request:
     types: [opened, synchronize, reopened]
 
 permissions:
@@ -26,6 +25,8 @@ jobs:
     steps:
       - name: Checkout base branch
         uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
 
       - name: Extract URLs added by this PR
         env:
