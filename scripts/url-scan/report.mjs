@@ -184,7 +184,7 @@ function buildComment(extracted, scan) {
   );
 }
 
-async function createOrUpdateCheckRun({ conclusion, title, summary }) {
+async function publishCommitStatus({ state, description }) {
   if (process.env.URL_SCAN_DRY_RUN === '1') return;
 
   const repo = process.env.GITHUB_REPOSITORY;
@@ -202,22 +202,28 @@ async function createOrUpdateCheckRun({ conclusion, title, summary }) {
   if (!prRes.ok) throw new Error(`获取 PR 详情失败: HTTP ${prRes.status}`);
   const prData = await prRes.json();
 
-  const res = await fetch(`https://api.github.com/repos/${repo}/check-runs`, {
-    method: 'POST',
-    headers: { ...apiHeaders, 'Content-Type': 'application/json' },
-    body: JSON.stringify({
-      name: 'scan-urls',
-      head_sha: prData.head.sha,
-      status: 'completed',
-      conclusion,
-      output: { title, summary },
-    }),
-  });
+  const runUrl =
+    process.env.GITHUB_SERVER_URL && process.env.GITHUB_RUN_ID
+      ? `${process.env.GITHUB_SERVER_URL}/${repo}/actions/runs/${process.env.GITHUB_RUN_ID}`
+      : undefined;
+  const res = await fetch(
+    `https://api.github.com/repos/${repo}/statuses/${prData.head.sha}`,
+    {
+      method: 'POST',
+      headers: { ...apiHeaders, 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        state,
+        context: 'scan-urls',
+        description,
+        ...(runUrl ? { target_url: runUrl } : {}),
+      }),
+    }
+  );
   if (!res.ok) {
     const text = await res.text();
-    throw new Error(`创建 scan-urls check run 失败: HTTP ${res.status} ${text}`);
+    throw new Error(`发布 scan-urls commit status 失败: HTTP ${res.status} ${text}`);
   }
-  console.log(`scan-urls check run 已创建于 PR head ${prData.head.sha}`);
+  console.log(`scan-urls=${state} 已发布于 PR head ${prData.head.sha}`);
 }
 
 async function main() {
@@ -242,12 +248,11 @@ async function main() {
   const missingScan = !scan;
   const failed = malicious > 0 || suspicious > 0 || missingScan || notScanned > 0;
 
-  await createOrUpdateCheckRun({
-    conclusion: failed ? 'failure' : 'success',
-    title: failed ? 'URL security scan failed' : 'URL security scan passed',
-    summary: failed
-      ? `Found ${malicious} malicious, ${suspicious} suspicious, and ${notScanned} not-scanned result(s).`
-      : 'No malicious or suspicious links found.',
+  await publishCommitStatus({
+    state: failed ? 'failure' : 'success',
+    description: failed
+      ? `Failed: ${malicious} malicious, ${suspicious} suspicious, ${notScanned} not scanned`
+      : 'URL security scan passed',
   });
 
   if (failed) {

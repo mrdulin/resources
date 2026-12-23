@@ -17,8 +17,8 @@ on:
 
 permissions:
   contents: read
-  checks: write
   pull-requests: write
+  statuses: write
 
 concurrency:
   group: url-scan-pr-${{ github.event.inputs.pr_number || github.event.pull_request.number }}
