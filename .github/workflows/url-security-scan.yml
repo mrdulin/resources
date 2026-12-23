@@ -59,3 +59,21 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
           PR_NUMBER: ${{ github.event.inputs.pr_number || github.event.number }}
         run: node scripts/url-scan/report.mjs
+
+  close-pr-on-scan-failure:
+    needs: scan-urls
+    if: ${{ always() && needs.scan-urls.result == 'failure' }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Close PR with failed URL scan
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          PR_NUMBER: ${{ github.event.inputs.pr_number || github.event.number }}
+        run: |
+          state=$(gh pr view "$PR_NUMBER" --json state --jq .state)
+          if [ "$state" = "OPEN" ]; then
+            gh pr close "$PR_NUMBER" --comment "URL 安全扫描失败，已自动关闭此 PR。请移除扫描报告标记的可疑或恶意链接后重新提交。"
+          else
+            echo "PR #$PR_NUMBER is already $state; nothing to close."
+          fi
