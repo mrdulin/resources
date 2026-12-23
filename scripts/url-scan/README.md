@@ -47,7 +47,7 @@ Checks tab 的实时日志同步输出 `[i/N] <url> -> 判定` 进度行。job �
 
 ## 安全说明
 
-workflow 使用 `pull_request_target` 以便 fork PR 也能写评论，但**不会执行 PR 引入的代码**：checkout 的是 base 分支，脚本只通过 API 读取 PR 的 diff 文本做分析。
+workflow 使用 `pull_request_target` 以便 fork PR 也能读取仓库 secret 并写评论，但**不会执行 PR 引入的代码**：checkout 的是 base 分支，脚本只通过 API 读取 PR 的 diff 文本做分析。报告与进度评论会转义来自 PR 的 Markdown 内容。
 
 ## 本地调试
 

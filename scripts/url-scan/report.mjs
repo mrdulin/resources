@@ -11,6 +11,7 @@
 import { readFileSync, existsSync, appendFileSync } from 'node:fs';
 import path from 'node:path';
 import { REPORT_MARKER, upsertPrComment } from './lib/pr-comment.mjs';
+import { escapeMarkdown } from './lib/markdown.mjs';
 
 const DATA_DIR = process.env.URL_SCAN_DATA_DIR || 'url-scan-data';
 const MAX_TABLE_ROWS = 50;
@@ -89,7 +90,7 @@ function load(name) {
 
 function fmtOccurrences(entry, more) {
   const occ = entry.occurrences || [];
-  const shown = occ.slice(0, 3).map((o) => `\`${o.file}:${o.line}\``);
+  const shown = occ.slice(0, 3).map((o) => escapeMarkdown(`${o.file}:${o.line}`));
   const suffix = occ.length > 3 ? `<br>${more}` : '';
   return shown.join('<br>') + suffix;
 }
@@ -130,10 +131,12 @@ function render(extracted, scan, t) {
     .filter((r) => r.verdict !== 'clean')
     .slice(0, MAX_TABLE_ROWS)
     .map((r) => {
-      const link = r.reportLink ? `[${r.url}](${r.reportLink})` : r.url;
+      const link = r.reportLink
+        ? `[${escapeMarkdown(r.url)}](${r.reportLink})`
+        : escapeMarkdown(r.url);
       const detail =
         r.verdict === 'not_scanned'
-          ? r.reason || t.unknownReason
+          ? escapeMarkdown(r.reason || t.unknownReason)
           : t.detail(r.malicious, r.suspicious);
       return `| ${t.label[r.verdict]} | ${link} | ${fmtOccurrences(r, t.more)} | ${detail} |`;
     });
@@ -149,8 +152,8 @@ function render(extracted, scan, t) {
     if (hits.length) {
       lines.push('<details>', `<summary>${summary}</summary>`, '');
       for (const r of hits) {
-        lines.push(`- \`${r.url}\``);
-        for (const e of r.engines) lines.push(`  - ${e}`);
+        lines.push(`- ${escapeMarkdown(r.url)}`);
+        for (const e of r.engines) lines.push(`  - ${escapeMarkdown(e)}`);
       }
       lines.push('', '</details>', '');
     }
@@ -161,7 +164,8 @@ function render(extracted, scan, t) {
   if (counts.not_scanned > 0) notes.push(t.noteNotScanned(counts.not_scanned));
   if (extracted?.overflow?.length) {
     const sample =
-      extracted.overflow.slice(0, 3).join(', ') + (extracted.overflow.length > 3 ? ' ...' : '');
+      extracted.overflow.slice(0, 3).map(escapeMarkdown).join(', ') +
+      (extracted.overflow.length > 3 ? ' ...' : '');
     notes.push(t.noteOverflow(extracted.overflow.length, sample));
   }
   if (extracted?.allowlisted?.length) notes.push(t.noteAllowlisted(extracted.allowlisted.length));
