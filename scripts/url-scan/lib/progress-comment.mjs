@@ -7,6 +7,7 @@
  *          pending: [{url, occurrences}], current?: {url, occurrences} }
  */
 import { REPORT_MARKER } from './pr-comment.mjs';
+import { escapeMarkdown } from './markdown.mjs';
 
 /**
  * 双语文案与术语。英文 label 是 canonical 名（与 CONTEXT.md「判定标签」一致），
@@ -60,7 +61,7 @@ const reportLinkFor = (url) =>
 
 function fmtWhere(entry, t) {
   const occ = entry.occurrences || [];
-  const shown = occ.slice(0, 2).map((o) => `\`${o.file}:${o.line}\``);
+  const shown = occ.slice(0, 2).map((o) => escapeMarkdown(`${o.file}:${o.line}`));
   const more = occ.length > 2 ? `<br>${t.more}` : '';
   const joined = shown.join('<br>') + more;
   return joined || '-';
@@ -74,15 +75,21 @@ function render(state, t) {
 
   const rows = [
     ...done.map((r) => {
-      const link = `[${r.url}](${reportLinkFor(r.url)})`;
+      const link = `[${escapeMarkdown(r.url)}](${reportLinkFor(r.url)})`;
       const detail =
         r.verdict === 'not_scanned'
-          ? r.reason || t.unknownReason
+          ? escapeMarkdown(r.reason || t.unknownReason)
           : t.detailCounts(r.malicious || 0, r.suspicious || 0);
-      return `| ${t.label[r.verdict] || r.verdict} | ${link} | ${fmtWhere(r, t)} | ${detail} |`;
+      return `| ${t.label[r.verdict] || escapeMarkdown(r.verdict)} | ${link} | ${
+        fmtWhere(r, t)
+      } | ${detail} |`;
     }),
-    ...(current ? [`| ${t.label.scanning} | ${current.url} | ${fmtWhere(current, t)} | - |`] : []),
-    ...pending.map((r) => `| ${t.label.pending} | ${r.url} | ${fmtWhere(r, t)} | - |`),
+    ...(current
+      ? [`| ${t.label.scanning} | ${escapeMarkdown(current.url)} | ${fmtWhere(current, t)} | - |`]
+      : []),
+    ...pending.map(
+      (r) => `| ${t.label.pending} | ${escapeMarkdown(r.url)} | ${fmtWhere(r, t)} | - |`
+    ),
   ];
   if (rows.length) {
     lines.push(`| ${t.thVerdict} | ${t.thLink} | ${t.thSource} | ${t.thDetail} |`, '|---|---|---|---|', ...rows, '');
