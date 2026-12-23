@@ -184,6 +184,42 @@ function buildComment(extracted, scan) {
   );
 }
 
+async function createOrUpdateCheckRun({ conclusion, title, summary }) {
+  if (process.env.URL_SCAN_DRY_RUN === '1') return;
+
+  const repo = process.env.GITHUB_REPOSITORY;
+  const pr = process.env.PR_NUMBER;
+  const token = process.env.GITHUB_TOKEN;
+  if (!repo || !pr || !token) return;
+
+  const apiHeaders = {
+    Accept: 'application/vnd.github+json',
+    Authorization: `Bearer ${token}`,
+    'X-GitHub-Api-Version': '2022-11-28',
+    'User-Agent': 'url-security-scan-bot',
+  };
+  const prRes = await fetch(`https://api.github.com/repos/${repo}/pulls/${pr}`, { headers: apiHeaders });
+  if (!prRes.ok) throw new Error(`获取 PR 详情失败: HTTP ${prRes.status}`);
+  const prData = await prRes.json();
+
+  const res = await fetch(`https://api.github.com/repos/${repo}/check-runs`, {
+    method: 'POST',
+    headers: { ...apiHeaders, 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      name: 'scan-urls',
+      head_sha: prData.head.sha,
+      status: 'completed',
+      conclusion,
+      output: { title, summary },
+    }),
+  });
+  if (!res.ok) {
+    const text = await res.text();
+    throw new Error(`创建 scan-urls check run 失败: HTTP ${res.status} ${text}`);
+  }
+  console.log(`scan-urls check run 已创建于 PR head ${prData.head.sha}`);
+}
+
 async function main() {
   const extracted = load('extracted.json');
   const scan = load('scan-results.json');
@@ -202,8 +238,22 @@ async function main() {
 
   const malicious = scan?.results?.filter((r) => r.verdict === 'malicious').length || 0;
   const suspicious = scan?.results?.filter((r) => r.verdict === 'suspicious').length || 0;
-  if (malicious > 0 || suspicious > 0) {
-    console.error(`发现 ${malicious} 个恶意、${suspicious} 个可疑链接，任务失败以阻止合并（运行期无人工放行）。`);
+  const notScanned = scan?.results?.filter((r) => r.verdict === 'not_scanned').length || 0;
+  const missingScan = !scan;
+  const failed = malicious > 0 || suspicious > 0 || missingScan || notScanned > 0;
+
+  await createOrUpdateCheckRun({
+    conclusion: failed ? 'failure' : 'success',
+    title: failed ? 'URL security scan failed' : 'URL security scan passed',
+    summary: failed
+      ? `Found ${malicious} malicious, ${suspicious} suspicious, and ${notScanned} not-scanned result(s).`
+      : 'No malicious or suspicious links found.',
+  });
+
+  if (failed) {
+    console.error(
+      `扫描未通过：恶意 ${malicious} 个、可疑 ${suspicious} 个、未完成 ${notScanned} 个；任务失败以阻止合并（运行期无人工放行）。`
+    );
     process.exit(1);
   }
 }
