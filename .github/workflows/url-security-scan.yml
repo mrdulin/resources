@@ -1,9 +1,9 @@
 name: URL Security Scan
 
-# pull_request_target 在 base 仓库上下文运行，可读取仓库 secrets。
-# 只 checkout base SHA 并运行可信脚本；绝不 checkout 或执行 PR 引入的代码。
+# pull_request 在 PR 上下文运行；显式 checkout base SHA，只运行可信脚本。
+# fork PR 无法读取仓库 secrets，需要维护者通过 workflow_dispatch 手动扫描。
 on:
-  pull_request_target:
+  pull_request:
     types: [opened, synchronize, reopened]
   # 手动一键重跑：Actions 页 "Run workflow" 填入目标 PR 编号即可。
   # 注意：手动触发也 checkout base 分支（master），使用 master 上当前的脚本，
@@ -62,7 +62,7 @@ jobs:
 
   close-pr-on-scan-failure:
     needs: scan-urls
-    if: ${{ always() && needs.scan-urls.result == 'failure' }}
+    if: ${{ always() && needs.scan-urls.result == 'failure' && (github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository) }}
     runs-on: ubuntu-latest
     steps:
       - name: Close PR with failed URL scan

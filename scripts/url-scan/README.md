@@ -4,7 +4,7 @@ PR 收到或更新时，自动扫描**新增行**中的站点链接，结果以�
 
 ## 组成
 
-- `.github/workflows/url-security-scan.yml` — workflow，触发：`pull_request_target`（opened / synchronize / reopened）与 `workflow_dispatch`（手动一键重跑，需填 PR 编号），job 名 `scan-urls`
+- `.github/workflows/url-security-scan.yml` — workflow，触发：`pull_request`（opened / synchronize / reopened）与 `workflow_dispatch`（手动一键重跑，需填 PR 编号），job 名 `scan-urls`
 - `scripts/url-scan/extract-urls.mjs` — 拉取 PR diff，提取新增行 URL（支持裸链接、markdown 链接、HTML href），去重、套白名单、单 PR 上限 20 个
 - `scripts/url-scan/scan-urls.mjs` — 调 VirusTotal API v3（先查缓存报告，无则提交扫描并轮询），带 429 限流退避；扫描期间实时更新进度评论
 - `scripts/url-scan/report.mjs` — 在 PR 上创建/更新报告评论（覆盖进度占位），有恶意链接时 `exit 1`
@@ -47,7 +47,7 @@ Checks tab 的实时日志同步输出 `[i/N] <url> -> 判定` 进度行。job �
 
 ## 安全说明
 
-workflow 使用 `pull_request_target` 以便 fork PR 也能读取仓库 secret 并写评论，但**不会执行 PR 引入的代码**：checkout 的是 base 分支，脚本只通过 API 读取 PR 的 diff 文本做分析。报告与进度评论会转义来自 PR 的 Markdown 内容。
+自动扫描使用 `pull_request`，并显式 checkout base SHA；脚本只通过 API 读取 PR diff，不执行 PR 引入的代码。GitHub 不会向 fork PR 的 `pull_request` 工作流提供仓库 secrets，因此 fork PR 的自动扫描会因缺少 VirusTotal key 而失败，但不会自动关闭 PR；维护者可通过上面的 `workflow_dispatch` 在仓库上下文中手动扫描。报告与进度评论会转义来自 PR 的 Markdown 内容。
 
 ## 本地调试
 
