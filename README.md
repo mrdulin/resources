@@ -28,6 +28,7 @@
 
 ## AI
 
+- [AITools](https://allaitools.app/) - Curated directory of 107 editorially reviewed AI tools across 18 categories with verified pricing tiers, local screenshots, and side-by-side comparisons.
 - [AI Gahaku](https://ai-art.tokyo) - The AI artist named “AI Gahaku” generates a masterpiece from your photo.
 - [达尔文.skill 2.0](https://github.com/alchaincyf/darwin-skill) - 像训练模型一样优化你的 Agent Skills。
 - [WorkBuddy蓝皮书](https://workbuddy.homes/) - 系统的 WorkBuddy 中文教程与使用指南，涵盖安装入门、真实案例、Skills、连接器、自动化和多智能体实践。
