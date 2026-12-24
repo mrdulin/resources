@@ -416,6 +416,7 @@ macOS (OS X 10.10  or higher) and Windows (Windows 7 or higher)
 
 ## Game
 
+- [Smartest Country Games](https://smartestcountrygames.com/) - Free, no-login 1v1 browser world trivia game across 196 countries and 781 questions with live Elo country leaderboards.
 - [Grim Dawn Tools](https://www.grimtools.com/) - A collection of tools for action role-playing game Grim Dawn
 - [CheapShark - PC Game Deals](https://www.cheapshark.com/) - Find all the best PC game deals. We show prices from Steam, GreenManGaming, GOG, Humble Bundle, and many others.
 - [eShop-Prices.com](https://eshop-prices.com/) - Compare Nintendo Switch game prices ▪︎ More than 8000 Games ▪︎ Find the best deal for any Nintendo Switch games ▪︎ Supports Chinese Renminbi Yuan
