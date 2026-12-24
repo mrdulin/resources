@@ -47,6 +47,7 @@
 - [AI Prompt Marketplace](https://www.aiprm.com/) - Get the most out of generative AI with the best prompts from our marketplace of prompt engineers.
 - [ChatPDF](https://www.chatpdf.com/) - Chat with any PDF
 - [ZZZ Code AI](https://zzzcode.ai/) - Free AI-powered website to get any programming question answered or code generated.
+- [Magic Hour](https://magichour.ai/) - Browser-based AI video, image, and audio creation and editing platform with a free tier, including image-to-video, lip sync, and developer APIs.
 
 ## Programming
 
@@ -240,6 +241,7 @@
 - [BulkPicTools](https://bulkpictools.com/) - Free browser-based bulk image processor. Compress, convert (HEIC/WebP/AVIF/PNG/JPG), resize, crop, watermark 1,000+ images at once. No upload, no account, works offline.
 - [FileOnTap HEIC to PNG](https://fileontap.com/heic-to-png/) - Free browser-based HEIC to PNG converter, files never uploaded.
 - [Cutout.Free](https://cutout.free/) - Free online background remover that exports a transparent PNG or a JPG with a white, blue, red or custom image background; no account needed.
+- [PixelArtHive](https://pixelarthive.com/) - Free browser-based image-to-pixel-art converter and pixel art upscaler; image processing runs locally in the browser.
 
 ## Video
 
@@ -396,6 +398,7 @@ macOS (OS X 10.10  or higher) and Windows (Windows 7 or higher)
 - [imgbox](https://imgbox.com/) - fast, simple image host
 - [Internet Archive](https://archive.org/) - Digital Library of Free & Borrowable Books, Movies, Music & Wayback Machine
 - [Local Guides](https://maps.google.com/localguides/home) - Local Guides is a global community of explorers who write reviews, share photos, answer questions, add or edit places, and check facts on Google Maps. Millions of people rely on contributions like yours to decide where to go and what to do.
+- [FeeSlate](https://feeslate.com/) - Free, no-signup U.S. seller, payment processing, and car auction fee calculators with official fee citations and reverse pricing.
 
 ## Blog
 
@@ -456,6 +459,7 @@ macOS (OS X 10.10  or higher) and Windows (Windows 7 or higher)
 
 ## Entertainment
 
+- [vivyTV](https://vivyv.com) - A small anime streaming site with no ads or popups.
 - [Louvre site des collections](https://collections.louvre.fr/en/) - The Collections database consists of entries for more than 480,000 works in the Musée du Louvre and Musée National Eugène-Delacroix. Updated on a daily basis, it is the result of the continuous research and documentation efforts carried out by teams of experts from both museums.
 - [fandom](http://fandom.wikia.com/)
 
