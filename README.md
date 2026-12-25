@@ -217,6 +217,7 @@
 
 - [Design Details](https://designdetails.io/) - Free library of real website designs with full-page captures, motion recordings, typography, and color breakdowns.
 - [motion-skills](https://github.com/iart-ai/motion-skills) - Free, MIT-licensed skills that help AI coding agents make motion graphics, kinetic typography and explainer videos.
+- [Free Graph Paper](https://freegraphpaper.org/) - Free, no-signup browser generator for custom printable graph, dot, isometric, and coordinate grid paper PDFs.
 
 ## Picture
 
