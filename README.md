@@ -32,6 +32,7 @@
 - [达尔文.skill 2.0](https://github.com/alchaincyf/darwin-skill) - 像训练模型一样优化你的 Agent Skills。
 - [WorkBuddy蓝皮书](https://workbuddy.homes/) - 系统的 WorkBuddy 中文教程与使用指南，涵盖安装入门、真实案例、Skills、连接器、自动化和多智能体实践。
 - [Cherry Studio AI](https://www.cherry-ai.com/) - Cherry Studio AI 是一款强大的多模型 AI 助手，支持 iOS、macOS 和 Windows 平台。快速切换多个先进的 LLM 模型，提升工作学习效率。
+- [Cue by Sophon](https://heycue.io/zh) - 免费起步的 macOS/Windows 桌面 AI 语音输入、免机器人会议纪要与端侧 Gemma 4 助手（获 Google DeepMind Gemmaverse 案例收录）。
 - [Faraday.dev](https://faraday.dev/) - Chat with AI Characters. Works offline. Zero configuration.
 - [Suno AI](https://www.suno.ai/) - We are building a future where anyone can make great music. No instrument needed, just imagination. From your mind to music.
 - [HuggingChat](https://huggingface.co/chat/) - The first open source alternative to ChatGPT. 💪
@@ -267,6 +268,7 @@
 ## Software&Tools
 
 - [Agent QA](https://github.com/vostride/agent-qa) - A source-available QA agent for creating and running natural-language web and mobile tests, retaining execution memory, and adapting flows when interfaces change. Licensed under FSL-1.1-ALv2, with each release converting to Apache-2.0 after two years; model, browser, or device providers configured by users may charge separately.
+- [PDF Redaction Leak Checker](https://sophon-llc.github.io/office-pdf-local-fidelity-benchmark/) - MIT 开源零上传浏览器工具，本地检测 PDF 伪装黑框涂黑漏字与元数据残留。
 - [Bypass-分流抢票](https://www.bypass.cn/) - 软件完全免费,全程自动抢票,自动抢候补,自动识别验证码,多线程秒单、稳定捡漏,支持多天、多车次、多席别、多乘客等功能，更多功能敬请期待。
 - [koreader](https://koreader.rocks/) - KOReader is a document viewer for E Ink devices. Supported fileformats include EPUB, PDF, DjVu, XPS, CBT, CBZ, FB2, PDB, TXT, HTML, RTF, CHM, DOC, MOBI and ZIP files. It’s available for Kindle, Kobo, PocketBook, Android and desktop Linux.
 - [All Online Tools in One Box | 10015 Tools](https://10015.io/) - All online tools you need in one box for free. Build anything online with “all-in-one toolbox”. All tools are easy-to-use, blazing fast & free.
