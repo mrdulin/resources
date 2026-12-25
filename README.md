@@ -167,6 +167,7 @@
   - [PRISM Break](https://prism-break.org/zh-CN/) - 粉碎棱镜——保护你自己的安全、隐私和自由！让我们逃离所有类似于棱镜计划、XKeyscore 和时代计划的全球信息监控项目。
   - [OBS Studio](https://obsproject.com/) - Free and open source software for video recording and live streaming.
   - [RustDesk](https://rustdesk.com/zh/) - 开源虚拟与远程桌面基础架构
+  - [A7s Builder](https://github.com/A7s-AI/a7s-builder) - MIT-licensed, agent-native AI product generator and SaaS starter built on TanStack Start and Cloudflare Workers/D1/R2 with the official cf CLI, multi-gateway billing (Stripe/Dodo/Waffo), and 8-locale support; source is free and third-party cloud, AI, and payment fees apply.
 
 - 方法论
 
