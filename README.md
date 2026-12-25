@@ -321,6 +321,7 @@ macOS (OS X 10.10  or higher) and Windows (Windows 7 or higher)
 - [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/) - a free SSH and Telnet client
 - [Insomnia](https://insomnia.rest/) - Insomnia REST Client
 - [ExtendsClass](https://extendsclass.com/) - Online developer tools: REST/SOAP Clients, SQLite browser, Regex/XPath/JSONPath Testers, code checkers, encoders and converters.
+- [JSONPathDesk](https://jsonpathdesk.com/) - Reads values from JSON by path in the browser and keeps large integers exact; supports keys and array indexes, not filters or wildcards.
 - [cmder](http://cmder.net/)
 - [Git Bash](https://git-scm.com/downloads) Git GUI Client 自带
 - [iTerm2 - Mac OS Terminal Replacement](https://www.iterm2.com/) - iTerm2 is a replacement for Terminal and the successor to iTerm
