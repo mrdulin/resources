@@ -417,6 +417,7 @@ macOS (OS X 10.10  or higher) and Windows (Windows 7 or higher)
 
 ## Game
 
+- [Otterhop — The Daily Skip](https://otterhopgame.com/) - Free, no-login browser word-skipping trivia game with 7 daily UTC rounds, forgiving fuzzy spelling, and Unlimited Practice across 5 topic packs.
 - [Grim Dawn Tools](https://www.grimtools.com/) - A collection of tools for action role-playing game Grim Dawn
 - [CheapShark - PC Game Deals](https://www.cheapshark.com/) - Find all the best PC game deals. We show prices from Steam, GreenManGaming, GOG, Humble Bundle, and many others.
 - [eShop-Prices.com](https://eshop-prices.com/) - Compare Nintendo Switch game prices ▪︎ More than 8000 Games ▪︎ Find the best deal for any Nintendo Switch games ▪︎ Supports Chinese Renminbi Yuan
