@@ -417,6 +417,7 @@ macOS (OS X 10.10  or higher) and Windows (Windows 7 or higher)
 
 ## Game
 
+- [DleCentral](https://dlecentral.com/) - Free curated directory of daily browser puzzle games across 11 categories, paired with 14 no-login original daily games and 66 spoiler-free strategy guides.
 - [Grim Dawn Tools](https://www.grimtools.com/) - A collection of tools for action role-playing game Grim Dawn
 - [CheapShark - PC Game Deals](https://www.cheapshark.com/) - Find all the best PC game deals. We show prices from Steam, GreenManGaming, GOG, Humble Bundle, and many others.
 - [eShop-Prices.com](https://eshop-prices.com/) - Compare Nintendo Switch game prices ▪︎ More than 8000 Games ▪︎ Find the best deal for any Nintendo Switch games ▪︎ Supports Chinese Renminbi Yuan
