@@ -263,6 +263,7 @@
 - [OWASP Cheat Sheet Series - 2](https://cheatsheetseries.owasp.org/index.html) - The OWASP Cheat Sheet Series was created to provide a concise collection of high value information on specific application security topics. These cheat sheets were created by various application security professionals who have expertise in specific topics.
 - [OverAPI](http://overapi.com/) - Collecting all the cheat sheets
 - [devhints](https://devhints.io/) - A ridiculous collection of web development cheatsheets
+- [ShortcutGrid](https://shortcutgrid.com/) - Free keyboard shortcuts, symbols, Alt codes and printable cheat sheets, no sign-up.
 - [Node.js ES2015/ES6, ES2016 and ES2017 support](https://node.green/)
 
 ## Software&Tools
