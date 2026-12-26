@@ -425,6 +425,7 @@ macOS (OS X 10.10  or higher) and Windows (Windows 7 or higher)
 - [Cкачать игры на ПК [последние версии 2022] через торрент бесплатно](https://byrut.org/) - Последние (полные) версии ПК игр со всеми обновлениями и дополнениями, с ежедневной публикацией новинок игр
 - [openra](https://www.openra.net/) - Red Alert, Command & Conquer, Dune 2000, Rebuilt for the Modern Era.
 - [minesweeper online](https://minesweeper.online/) - Playing minesweeper is our passion. That's why we strive to make it the greatest game in the world!
+- [MinesweeperHQ Solver](https://minesweeperhq.com/solver/) - Enter a board to see which squares are safe and how the clues imply each move.
 - [电玩巴士](http://www.tgbus.com/) - 中国游戏第一门户*电玩巴士*电视游戏*电子游戏*网络游戏*手机游戏*网页游戏
 - [游民星空](http://www.gamersky.com/) - 大型单机游戏媒体 提供最具特色单机游戏资讯、下载
 - [方块游戏](http://www.cubejoy.com/) - 中文PC单机游戏平台,致力于为用户提供丰富的游戏内容,不断将全球优秀作品引入中国,玩单机游戏,来方块游戏平台
