@@ -217,6 +217,8 @@
 
 - [Design Details](https://designdetails.io/) - Free library of real website designs with full-page captures, motion recordings, typography, and color breakdowns.
 - [motion-skills](https://github.com/iart-ai/motion-skills) - Free, MIT-licensed skills that help AI coding agents make motion graphics, kinetic typography and explainer videos.
+- [DESIGN:OS Studio](https://jangtrinh.github.io/design-os-studio/) - Free desktop interface design app that opens and saves .fig files and lets an AI coding agent edit the open file through a built-in MCP server.
+- [DESIGN:OS Brand](https://github.com/jangtrinh/design-os-brand) - Free, source-available (PolyForm Shield) agent skill and CLI that take a brand brief to a logo, label and box and check them for print.
 
 ## Picture
 
