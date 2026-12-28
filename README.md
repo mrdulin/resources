@@ -399,6 +399,7 @@ macOS (OS X 10.10  or higher) and Windows (Windows 7 or higher)
 - [Internet Archive](https://archive.org/) - Digital Library of Free & Borrowable Books, Movies, Music & Wayback Machine
 - [Local Guides](https://maps.google.com/localguides/home) - Local Guides is a global community of explorers who write reviews, share photos, answer questions, add or edit places, and check facts on Google Maps. Millions of people rely on contributions like yours to decide where to go and what to do.
 - [FeeSlate](https://feeslate.com/) - Free, no-signup U.S. seller, payment processing, and car auction fee calculators with official fee citations and reverse pricing.
+- [skillmd-lint](https://github.com/Mine-FNL/skillmd-lint) - Offline linter for SKILL.md files: 34 rules plus a JSON Schema for the frontmatter block, exiting non-zero on errors so it can gate pre-commit and CI; MIT, no API key, and it installs from git.
 
 ## Blog
 
