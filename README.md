@@ -241,6 +241,7 @@
 - [The Met Collection](https://www.metmuseum.org/art/collection/) - The Met presents over 5,000 years of art from around the world for everyone to experience and enjoy.
 - [BulkPicTools](https://bulkpictools.com/) - Free browser-based bulk image processor. Compress, convert (HEIC/WebP/AVIF/PNG/JPG), resize, crop, watermark 1,000+ images at once. No upload, no account, works offline.
 - [FileOnTap HEIC to PNG](https://fileontap.com/heic-to-png/) - Free browser-based HEIC to PNG converter, files never uploaded.
+- [Bunny Cleaner HEIC to JPG](https://bunnycleaner.com/heic-to-jpg/) - Convert up to ten HEIC or HEIF photos locally and download the JPEGs separately or as a ZIP.
 - [Cutout.Free](https://cutout.free/) - Free online background remover that exports a transparent PNG or a JPG with a white, blue, red or custom image background; no account needed.
 
 ## Video
@@ -393,6 +394,7 @@ macOS (OS X 10.10  or higher) and Windows (Windows 7 or higher)
 - [WebPagetest](http://www.webpagetest.org/) - Website Performance and Optimization Test
 - [WebTorrent](https://webtorrent.io/) - Streaming browser torrent client
 - [Smallpdf](https://smallpdf.com/) - A Free Solution to all your PDF Problems
+- [Bunny Sign PDF](https://sign.bunnypdf.com/sign-pdf/) - Add a drawn signature or text to a PDF page and save a copy without uploading the document.
 - [Convertio](https://convertio.co/) -  File Converter
 - [Fast](https://fast.com/) - Internet Speed Test
 - [imgbox](https://imgbox.com/) - fast, simple image host
