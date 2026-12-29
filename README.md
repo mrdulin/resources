@@ -49,6 +49,7 @@
 - [ZZZ Code AI](https://zzzcode.ai/) - Free AI-powered website to get any programming question answered or code generated.
 - [Magic Hour](https://magichour.ai/) - Browser-based AI video, image, and audio creation and editing platform with a free tier, including image-to-video, lip sync, and developer APIs.
 - [Screentell](https://screentell.com/) - Browser-based screen recorder and video editor: record screen, camera and audio, then add focus zoom, 3D camera motion and annotations on a multi-track timeline.
+- [Fish Voice](https://fishvoices.com/) - Browser-based AI voice generator and text-to-speech studio with 300+ public voice styles across English, Chinese, Japanese, Korean, Spanish and Portuguese, script-directed delivery, prompt-driven voice design and consent-gated private cloning from 10-60 second authorized reference clips. Free welcome credits and a 120-character test render; paid plans from $9.90/month.
 
 ## Programming
 
