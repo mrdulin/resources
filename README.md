@@ -399,6 +399,7 @@ macOS (OS X 10.10  or higher) and Windows (Windows 7 or higher)
 - [Internet Archive](https://archive.org/) - Digital Library of Free & Borrowable Books, Movies, Music & Wayback Machine
 - [Local Guides](https://maps.google.com/localguides/home) - Local Guides is a global community of explorers who write reviews, share photos, answer questions, add or edit places, and check facts on Google Maps. Millions of people rely on contributions like yours to decide where to go and what to do.
 - [FeeSlate](https://feeslate.com/) - Free, no-signup U.S. seller, payment processing, and car auction fee calculators with official fee citations and reverse pricing.
+- [StayLocalKit](https://staylocalkit.com) - Browser-local file utilities for PDFs, images, GIFs, and audio that process everything on-device with no uploads or sign-up.
 
 ## Blog
 
