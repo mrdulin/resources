@@ -50,6 +50,8 @@
 - [Magic Hour](https://magichour.ai/) - Browser-based AI video, image, and audio creation and editing platform with a free tier, including image-to-video, lip sync, and developer APIs.
 - [Screentell](https://screentell.com/) - Browser-based screen recorder and video editor: record screen, camera and audio, then add focus zoom, 3D camera motion and annotations on a multi-track timeline.
 
+- [CiteRepair GEO Skill](https://citerepair.com/geo-skill) - Free skill for Claude Code and Codex that audits and fixes AI crawler access, llms.txt, JSON-LD and missing buyer answers in a website's code without inventing facts.
+
 ## Programming
 
 - Algorithms
