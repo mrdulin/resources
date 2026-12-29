@@ -49,6 +49,7 @@
 - [ZZZ Code AI](https://zzzcode.ai/) - Free AI-powered website to get any programming question answered or code generated.
 - [Magic Hour](https://magichour.ai/) - Browser-based AI video, image, and audio creation and editing platform with a free tier, including image-to-video, lip sync, and developer APIs.
 - [Screentell](https://screentell.com/) - Browser-based screen recorder and video editor: record screen, camera and audio, then add focus zoom, 3D camera motion and annotations on a multi-track timeline.
+- [PresellKit](https://presellkit.com/) - AI advertorial and listicle builder for DTC product ads: paste a product link or type the details, edit the pre-sell page on screen, change the price everywhere at once and download it as a standalone HTML/CSS page in a ZIP you own, with a free Breakeven ROAS calculator.
 
 ## Programming
 
