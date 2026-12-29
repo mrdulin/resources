@@ -49,6 +49,7 @@
 - [ZZZ Code AI](https://zzzcode.ai/) - Free AI-powered website to get any programming question answered or code generated.
 - [Magic Hour](https://magichour.ai/) - Browser-based AI video, image, and audio creation and editing platform with a free tier, including image-to-video, lip sync, and developer APIs.
 - [Screentell](https://screentell.com/) - Browser-based screen recorder and video editor: record screen, camera and audio, then add focus zoom, 3D camera motion and annotations on a multi-track timeline.
+- [Tatany AI Tattoo Generator](https://tatany.app/ai-tattoo-generator) - Browser AI tattoo generator that turns ideas, names or reference photos into original designs in 12 styles, with one free daily generation and no sign-up.
 
 ## Programming
 
