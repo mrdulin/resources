@@ -49,6 +49,7 @@
 - [ZZZ Code AI](https://zzzcode.ai/) - Free AI-powered website to get any programming question answered or code generated.
 - [Magic Hour](https://magichour.ai/) - Browser-based AI video, image, and audio creation and editing platform with a free tier, including image-to-video, lip sync, and developer APIs.
 - [Screentell](https://screentell.com/) - Browser-based screen recorder and video editor: record screen, camera and audio, then add focus zoom, 3D camera motion and annotations on a multi-track timeline.
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Free 15-language health directory, 60 browser-private clinical calculators & 52 health quizzes, 5 `SKILL.md` agent skills, and zero-auth read-only Remote MCP (`https://healthvietnam.com/mcp`, educational reference only).
 
 ## Programming
 
