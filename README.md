@@ -49,6 +49,7 @@
 - [ZZZ Code AI](https://zzzcode.ai/) - Free AI-powered website to get any programming question answered or code generated.
 - [Magic Hour](https://magichour.ai/) - Browser-based AI video, image, and audio creation and editing platform with a free tier, including image-to-video, lip sync, and developer APIs.
 - [Screentell](https://screentell.com/) - Browser-based screen recorder and video editor: record screen, camera and audio, then add focus zoom, 3D camera motion and annotations on a multi-track timeline.
+- [CiteRepair](https://citerepair.com/) - Free AI search visibility checker for SaaS, B2B and content teams: enter your website, choose buyer questions and a target country, then see whether ChatGPT Search, Gemini and Google AI Overviews name or link your site or cite competitors instead. Read every full answer side by side and generate a publish-ready fix file for the citation gaps; no account is required for a free check.
 
 ## Programming
 
