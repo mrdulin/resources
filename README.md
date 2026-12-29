@@ -49,6 +49,7 @@
 - [ZZZ Code AI](https://zzzcode.ai/) - Free AI-powered website to get any programming question answered or code generated.
 - [Magic Hour](https://magichour.ai/) - Browser-based AI video, image, and audio creation and editing platform with a free tier, including image-to-video, lip sync, and developer APIs.
 - [Screentell](https://screentell.com/) - Browser-based screen recorder and video editor: record screen, camera and audio, then add focus zoom, 3D camera motion and annotations on a multi-track timeline.
+- [CorpusIQ](https://www.corpusiq.io/) - Hosted MCP server that connects 40+ business tools such as QuickBooks, Shopify, HubSpot and Google Analytics to ChatGPT, Claude and Perplexity and returns source-cited answers; 30-day free trial, then paid plans from $29.95 a month.
 
 ## Programming
 
