@@ -49,6 +49,7 @@
 - [ZZZ Code AI](https://zzzcode.ai/) - Free AI-powered website to get any programming question answered or code generated.
 - [Magic Hour](https://magichour.ai/) - Browser-based AI video, image, and audio creation and editing platform with a free tier, including image-to-video, lip sync, and developer APIs.
 - [Screentell](https://screentell.com/) - Browser-based screen recorder and video editor: record screen, camera and audio, then add focus zoom, 3D camera motion and annotations on a multi-track timeline.
+- [TalkSlice Twitch to TikTok](https://talkslice.com/twitch-to-tiktok) - Browser-based stream clipper that turns 16:9 Twitch streams into 9:16 TikTok clips with the facecam cleanly framed above gameplay and captions kept inside TikTok UI safe zones, offering 60 free starter minutes.
 
 ## Programming
 
