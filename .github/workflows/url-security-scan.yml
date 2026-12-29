@@ -1,7 +1,9 @@
 name: URL Security Scan
 
-# 仅在 PR review 提交且状态为 approved 时扫描；显式 checkout base SHA，绝不 checkout PR head。
+# PR 新建/更新或获批后扫描；显式 checkout base SHA，绝不 checkout PR head。
 on:
+  pull_request_target:
+    types: [opened, synchronize, reopened]
   pull_request_review:
     types: [submitted]
   # 手动一键重跑：Actions 页 "Run workflow" 填入目标 PR 编号即可。
@@ -27,7 +29,7 @@ jobs:
   # job 无自定义 name，check run 名称即 "scan-urls"，
   # 分支保护 Required status check 请选择 "scan-urls"
   scan-urls:
-    if: ${{ github.event_name == 'workflow_dispatch' || github.event.review.state == 'approved' }}
+    if: ${{ github.event_name == 'pull_request_target' || github.event_name == 'workflow_dispatch' || github.event.review.state == 'approved' }}
     runs-on: ubuntu-latest
     timeout-minutes: 15
     # 注意: runner 上下文在 job 级 env 不可用（会导致整个 workflow startup failure，
