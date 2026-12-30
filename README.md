@@ -271,6 +271,7 @@
 - [Bypass-分流抢票](https://www.bypass.cn/) - 软件完全免费,全程自动抢票,自动抢候补,自动识别验证码,多线程秒单、稳定捡漏,支持多天、多车次、多席别、多乘客等功能，更多功能敬请期待。
 - [koreader](https://koreader.rocks/) - KOReader is a document viewer for E Ink devices. Supported fileformats include EPUB, PDF, DjVu, XPS, CBT, CBZ, FB2, PDB, TXT, HTML, RTF, CHM, DOC, MOBI and ZIP files. It’s available for Kindle, Kobo, PocketBook, Android and desktop Linux.
 - [All Online Tools in One Box | 10015 Tools](https://10015.io/) - All online tools you need in one box for free. Build anything online with “all-in-one toolbox”. All tools are easy-to-use, blazing fast & free.
+- [WebToolsPlanet](https://webtoolsplanet.com/) - Free online utilities for image editing, PDF tasks, code formatting, and file conversion, with most processing done in the browser.
 - [carbon](https://carbon.now.sh/) - Create and share beautiful images of your source code.
 Start typing or drop a file into the text area to get started.
 - [GitHub Contribution Chart Generator](https://github-contributions.vercel.app/) - Generates an image of all your GitHub contributions since you have signed up, so you can use it in social media.
