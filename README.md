@@ -51,7 +51,6 @@
 - [Screentell](https://screentell.com/) - Browser-based screen recorder and video editor: record screen, camera and audio, then add focus zoom, 3D camera motion and annotations on a multi-track timeline.
 - [CutVoke](https://github.com/frankShan001/CutVoke) - Open-source, local-first AI video editor with an MCP server so Claude Code, Codex or other MCP clients can edit a real multi-track timeline alongside you.
 
-
 ## Programming
 
 - Algorithms
