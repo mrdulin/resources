@@ -49,6 +49,7 @@
 - [ZZZ Code AI](https://zzzcode.ai/) - Free AI-powered website to get any programming question answered or code generated.
 - [Magic Hour](https://magichour.ai/) - Browser-based AI video, image, and audio creation and editing platform with a free tier, including image-to-video, lip sync, and developer APIs.
 - [Screentell](https://screentell.com/) - Browser-based screen recorder and video editor: record screen, camera and audio, then add focus zoom, 3D camera motion and annotations on a multi-track timeline.
+- [Veselo AI](https://veselo.ai/en/) - Unified pay-as-you-go multimodal AI Studio and OpenAI/Anthropic-compatible API gateway (304 live models across 40 providers: LLMs, video, image, TTS, music, STT, embeddings, rerank) with a remote OAuth 2.1 MCP server and [MIT SDKs](https://github.com/KOLAYDER69/veselo-ai).
 
 ## Programming
 
